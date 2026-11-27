@@ -1,9 +1,0 @@
-# Python 3.10, 3.11 ou 3.12 (recomendado: 3.11)
-streamlit==1.45.1
-pandas>=2.2,<4
-numpy>=1.26,<3
-plotly==6.0.1
-SQLAlchemy==2.0.41
-PyMySQL==1.1.1
-cryptography>=42        # exigido pelo PyMySQL para a autenticação padrão do MySQL 8
-pytest==8.3.5
