@@ -1,0 +1,33 @@
+{
+  "gerado_em": "2026-11-26T23:40:24",
+  "registros": 96362,
+  "situacao_qualidade": "Boa",
+  "pct_registros_com_problema_critico": 0.0031,
+  "alertas_origem": {
+    "alerta_id_duplicado": 1,
+    "alerta_br_invalida": 1,
+    "alerta_soma_pessoas": 3,
+    "alerta_feridos_inconsistentes": 0,
+    "alerta_dia_semana_corrigido": 0,
+    "alerta_pessoas_extremas": 456,
+    "alerta_veiculos_extremos": 263,
+    "alerta_km_extremo": 6
+  },
+  "kpis": {
+    "acidentes": 96362,
+    "mortos": 6398,
+    "feridos": 86670,
+    "feridos_graves": 21423,
+    "feridos_leves": 65247,
+    "pessoas": 216259,
+    "veiculos": 158110,
+    "acidentes_fatais": 5355,
+    "pct_fatais": 5.5571698387331105,
+    "mortos_100": 6.639546709283743,
+    "graves_100": 22.2317926153463,
+    "principal_causa": "Falta de atenção",
+    "principal_causa_especifica": "Falta de atenção",
+    "uf_top": "MG",
+    "uf_top_acidentes": 14371
+  }
+}
