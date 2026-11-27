@@ -1,0 +1,25 @@
+/* Identidade visual — usa apenas classes próprias (.hero, .kpi, .insight) para não
+   depender de seletores internos instáveis do Streamlit. */
+.hero{background:linear-gradient(135deg,#0B2545 0%,#13315C 70%,#1D4E89 100%);color:#fff;
+  border-radius:14px;padding:22px 26px;margin-bottom:18px}
+.hero h1{color:#fff;font-size:1.7rem;margin:2px 0 6px 0;padding:0;line-height:1.2}
+.hero p{color:#DCE9F7;margin:0;font-size:1.02rem}
+.hero-ctx{color:#9CC4EA;font-size:.8rem;letter-spacing:.02em}
+.kpi{background:#fff;border:1px solid #E1E8F0;border-left:6px solid #0B2545;border-radius:10px;
+  padding:12px 14px;margin-bottom:12px;box-shadow:0 1px 2px rgba(11,37,69,.06);min-height:86px}
+.kpi-rot{font-size:.78rem;color:#5B6778;text-transform:uppercase;letter-spacing:.04em}
+.kpi-val{font-size:1.65rem;font-weight:700;color:#0B2545;line-height:1.25;word-break:break-word}
+.kpi-grave{border-left-color:#D62839}.kpi-grave .kpi-val{color:#D62839}
+.kpi-atencao{border-left-color:#F2B705}
+.kpi-info{border-left-color:#4FA3E0}
+.kpi-neutro{border-left-color:#8A94A6}
+.insight{background:#F8FAFD;border:1px solid #E1E8F0;border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.insight-grave{border-left:6px solid #D62839}.insight-atencao{border-left:6px solid #F2B705}
+.insight-info{border-left:6px solid #4FA3E0}.insight-neutro{border-left:6px solid #8A94A6}
+.insight-eixo{font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:#5B6778}
+.insight-tit{font-weight:700;color:#0B2545;font-size:1.02rem;margin:2px 0 4px 0}
+.insight-ev{color:#1B2430;font-size:.93rem;margin-bottom:6px}
+.insight-acao{color:#13315C;font-size:.9rem}
+.aviso-proto{background:#FFF8E1;border:1px solid #F2B705;border-radius:10px;padding:10px 14px;
+  color:#5A4500;font-size:.9rem;margin-bottom:14px}
+@media (max-width:640px){.hero h1{font-size:1.3rem}.kpi-val{font-size:1.35rem}}
